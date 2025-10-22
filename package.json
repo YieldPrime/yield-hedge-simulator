@@ -1,0 +1,12 @@
+{
+  "name": "yield-hedge-simulator",
+  "version": "1.0.0",
+  "description": "Yield Hedge Simulator powered by @YieldPrime",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "build": "echo 'No build step required'"
+  },
+  "author": "@YieldPrime",
+  "license": "MIT"
+}
